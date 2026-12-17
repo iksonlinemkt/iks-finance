@@ -285,7 +285,7 @@ export default function FinanceForm({ onSaved }) {
           {/* ราคารถ */}
           <div>
             <div className="section-title">
-              <span className="bg-blue-500 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">4</span>
+              <span className="bg-brand-600 text-white w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">4</span>
               ราคารถ
             </div>
             <div className="space-y-3">
@@ -305,9 +305,9 @@ export default function FinanceForm({ onSaved }) {
                 <label className="form-label">ลดราคา CRP</label>
                 <input type="number" value={form.discountCRP} onChange={e => set('discountCRP', e.target.value)} className="form-input" placeholder="0" />
               </div>
-              <div className="bg-blue-50 rounded-lg p-3 border border-blue-100">
-                <label className="form-label text-blue-700 font-semibold">ราคารถรวม</label>
-                <div className="text-blue-700 font-bold text-xl">{fmtNum(calc.totalCarPrice) || '-'}</div>
+              <div className="bg-brand-50 rounded-lg p-3 border border-brand-100">
+                <label className="form-label text-brand-700 font-semibold">ราคารถรวม</label>
+                <div className="text-brand-700 font-bold text-xl">{fmtNum(calc.totalCarPrice) || '-'}</div>
               </div>
             </div>
           </div>
@@ -441,8 +441,8 @@ export default function FinanceForm({ onSaved }) {
       {/* Hidden PNG template */}
       <div className="fixed -top-[9999px] left-0">
         <div ref={pngRef} style={{ width: 600, padding: 32, background: '#fff', fontFamily: 'Sarabun, sans-serif' }}>
-          <div style={{ borderBottom: '3px solid #1e3a8a', paddingBottom: 12, marginBottom: 16 }}>
-            <div style={{ fontSize: 20, fontWeight: 700, color: '#1e3a8a' }}>IKS Finance — ใบคำขอสินเชื่อ</div>
+          <div style={{ borderBottom: '3px solid #1a489e', paddingBottom: 12, marginBottom: 16 }}>
+            <div style={{ fontSize: 20, fontWeight: 700, color: '#1a489e' }}>IKS Finance — ใบคำขอสินเชื่อ</div>
             <div style={{ fontSize: 12, color: '#64748b' }}>วันที่: {form.submitDate}</div>
           </div>
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14 }}>
