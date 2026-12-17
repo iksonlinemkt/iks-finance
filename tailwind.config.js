@@ -4,16 +4,25 @@ export default {
   theme: {
     extend: {
       colors: {
+        // IKS CI: น้ำเงิน (ตามโลโก้ #1A489E) + ทองแดง
         brand: {
-          50:  '#eff6ff',
-          100: '#dbeafe',
-          500: '#1d4ed8',
-          600: '#1e40af',
-          700: '#1e3a8a',
-          800: '#1e3070',
-          900: '#172554',
+          50:  '#eef3fb',
+          100: '#dce6f7',
+          500: '#2a5bb5',
+          600: '#1a489e',
+          700: '#153a82',
+          800: '#102d66',
+          900: '#0b1f4a',
         },
-        accent: '#f59e0b',
+        copper: {
+          50:  '#fbf1ed',
+          100: '#f4dcd2',
+          300: '#d9a08a',
+          500: '#b76649',
+          600: '#9b4121',
+          700: '#7d3319',
+        },
+        accent: '#b76649',
       },
       fontFamily: {
         sans: ['Sarabun', 'sans-serif'],

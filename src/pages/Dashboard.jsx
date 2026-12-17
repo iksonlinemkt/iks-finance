@@ -5,8 +5,8 @@ import { BRANCHES, BRANCH_CODES } from '../utils/dropdownData'
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, PieChart, Pie, Cell, ResponsiveContainer } from 'recharts'
 import { TrendingUp, CheckCircle, XCircle, Clock, Filter } from 'lucide-react'
 
-const BRANCH_COLORS = { 'บางนา': '#3b82f6', 'ศรีนครินทร์': '#10b981', 'บางเสาธง': '#f59e0b', 'เกษตร': '#f97316', 'IKS': '#374151' }
-const STATUS_COLORS = { 'รับใบคำขอ': '#3b82f6', 'ส่ง Finance': '#f59e0b', 'ขอเอกสารเพิ่มเติม': '#f97316', 'รอผล': '#8b5cf6', 'ปรับเงื่อนไข': '#06b6d4', 'อนุมัติ': '#10b981', 'อนุมัติแบบปรับเงื่อนไข': '#059669', 'ไม่อนุมัติ': '#ef4444' }
+const BRANCH_COLORS = { 'บางนา': '#1a489e', 'ศรีนครินทร์': '#10b981', 'บางเสาธง': '#f59e0b', 'เกษตร': '#f97316', 'IKS': '#374151' }
+const STATUS_COLORS = { 'รับใบคำขอ': '#1a489e', 'ส่ง Finance': '#f59e0b', 'ขอเอกสารเพิ่มเติม': '#f97316', 'รอผล': '#8b5cf6', 'ปรับเงื่อนไข': '#06b6d4', 'อนุมัติ': '#10b981', 'อนุมัติแบบปรับเงื่อนไข': '#059669', 'ไม่อนุมัติ': '#ef4444' }
 const BRANCH_LIST = ['บางนา', 'ศรีนครินทร์', 'บางเสาธง', 'เกษตร']
 
 export default function Dashboard() {
@@ -156,7 +156,7 @@ export default function Dashboard() {
               <XAxis dataKey="name" tick={{ fontSize: 12 }} />
               <YAxis tick={{ fontSize: 12 }} />
               <Tooltip />
-              <Bar dataKey="วัน" fill="#3b82f6" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="วัน" fill="#1a489e" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -184,7 +184,7 @@ export default function Dashboard() {
             <XAxis type="number" tick={{ fontSize: 12 }} />
             <YAxis dataKey="name" type="category" tick={{ fontSize: 12 }} />
             <Tooltip />
-            <Bar dataKey="value" fill="#3b82f6" radius={[0, 4, 4, 0]} name="จำนวนเคส" />
+            <Bar dataKey="value" fill="#1a489e" radius={[0, 4, 4, 0]} name="จำนวนเคส" />
           </BarChart>
         </ResponsiveContainer>
       </div>
