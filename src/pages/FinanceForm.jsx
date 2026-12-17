@@ -442,6 +442,7 @@ export default function FinanceForm({ onSaved }) {
       <div className="fixed -top-[9999px] left-0">
         <div ref={pngRef} style={{ width: 600, padding: 32, background: '#fff', fontFamily: 'Sarabun, sans-serif' }}>
           <div style={{ borderBottom: '3px solid #1a489e', paddingBottom: 12, marginBottom: 16 }}>
+            <img src="/logo.png" alt="IKS อีซูซุกรุงเทพเซลส์" style={{ height: 44, display: 'block', marginBottom: 10 }} />
             <div style={{ fontSize: 20, fontWeight: 700, color: '#1a489e' }}>IKS Finance — ใบคำขอสินเชื่อ</div>
             <div style={{ fontSize: 12, color: '#64748b' }}>วันที่: {form.submitDate}</div>
           </div>
