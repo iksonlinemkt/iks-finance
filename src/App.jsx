@@ -4,8 +4,16 @@ import FinanceForm from './pages/FinanceForm'
 import CaseList from './pages/CaseList'
 import Dashboard from './pages/Dashboard'
 
+const TAB_IDS = ['form', 'cases', 'dashboard']
+const tabFromHash = () => {
+  const h = window.location.hash.replace('#', '')
+  return TAB_IDS.includes(h) ? h : 'form'
+}
+
 export default function App() {
-  const [tab, setTab] = useState('form')
+  // จำหน้าที่เปิดไว้ใน URL (#cases ฯลฯ) รีเฟรชแล้วไม่เด้งกลับหน้าแรก
+  const [tab, setTabState] = useState(tabFromHash)
+  const setTab = t => { setTabState(t); window.history.replaceState(null, '', '#' + t) }
   const [refreshKey, setRefreshKey] = useState(0)
 
   const handleSaved = () => {
